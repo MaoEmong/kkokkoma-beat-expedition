@@ -1,0 +1,30 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
+const html=readFileSync(process.env.GAME_HTML||new URL('../index.html',import.meta.url),'utf8');
+const box={console,structuredClone};box.globalThis=box;
+vm.createContext(box);vm.runInContext(html.match(/<script id="game-code">([\s\S]*?)<\/script>/)[1],box);
+const R=box.RhythmGame||{};
+const validSave=()=>({version:1,sceneId:'mg_armor',party:{hp:20,maxHp:100},appliedIds:[],settings:{masterVolume:1,latencyOffsetMs:0},record:{actElapsedSeconds:0,battles:[],judgeCounts:{perfect:0,good:0,miss:0},errorsMs:[]},pendingRewards:{}});
+test('실제 생성물은 단일 판정기를 공개한다',()=>assert.equal(typeof R.Judge,'function'));
+for(const sign of [-1,1]) for(const [delta,grade] of [[69.999,'perfect'],[70,'perfect'],[70.001,'good'],[149.999,'good'],[150,'good'],[150.001,'stray']]){
+ test(`경계 ${sign*delta}ms → ${grade}`,()=>{assert.ok(R.Judge,'판정기 구현 필요');const j=new R.Judge([{id:'a',time:1}]);assert.equal(j.hit(1+sign*delta/1000).grade,grade);});
+}
+test('창 겹침·동률은 이른 노트 하나, 중복 입력은 같은 노트 재적중 금지',()=>{assert.ok(R.Judge);const j=new R.Judge([{id:'b',time:1.2},{id:'a',time:1}]);assert.equal(j.hit(1.1).id,'a');assert.equal(j.hit(1.1).id,'b');assert.equal(j.hit(1.1).grade,'stray');});
+test('미입력은 마감 이후 한 번, 양수 보정은 마감도 늦춘다',()=>{assert.ok(R.Judge);const j=new R.Judge([{id:'a',time:1}],{offsetMs:100});assert.equal(j.expire(1.25).length,0);assert.equal(j.expire(1.25001).length,1);assert.equal(j.expire(2).length,0);});
+test('얼리·레이트 보정은 같은 창 이동을 적용한다',()=>{assert.ok(R.Judge);for(const ms of [-200,200]){const j=new R.Judge([{id:'a',time:1}],{offsetMs:ms});assert.equal(j.hit(1+ms/1000).grade,'perfect');}});
+test('반복·예약키·눌림·동시 키 20ms는 무시하고 해제 후 새 입력 허용',()=>{assert.ok(R.InputGate);const g=new R.InputGate(20);assert.equal(g.press({code:'KeyA'},1),true);assert.equal(g.press({code:'KeyB'},1.019),false);g.release('KeyA');assert.equal(g.press({code:'KeyA',repeat:true},1.1),false);assert.equal(g.press({code:'KeyA',ctrlKey:true},1.2),false);assert.equal(g.press({code:'F5'},1.3),false);assert.equal(g.press({code:'KeyA'},1.4),true);assert.equal(g.press({code:'KeyA'},2),false);});
+test('변신 임계 초과 피해를 버리고 한 번만 변신한다',()=>{assert.ok(R.damageEnemy);let b={hp:50,maxHp:84,phase:0,transformed:false};R.damageEnemy(b,30,.5);assert.equal(b.hp,42);assert.equal(b.phase,1);R.damageEnemy(b,30,.5);assert.equal(b.hp,12);assert.equal(b.phase,1);});
+test('보상·성장은 적용 ID로 중복되지 않는다',()=>{assert.ok(R.applyOnce);const s={appliedIds:[],party:{hp:20,maxHp:100}};for(let i=0;i<2;i++)R.applyOnce(s,'growth',()=>{s.party.maxHp+=10;});assert.equal(s.party.maxHp,110);assert.equal(s.party.hp,20);});
+test('저장·불러오기·손상·버전·쓰기 실패를 구분한다',()=>{assert.ok(R.SaveStore);const m=new Map();const storage={getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)};const st=new R.SaveStore(storage);const s=validSave();assert.equal(st.write(s).ok,true);assert.equal(st.read().data.party.hp,20);storage.setItem(st.key,'{');assert.equal(st.read().error,'corrupt');assert.equal(st.write(s).error,'protected');storage.setItem(st.key,JSON.stringify({...s,version:9}));assert.equal(new R.SaveStore(storage).read().error,'version');assert.equal(new R.SaveStore({getItem(){throw Error();}}).read().error,'unavailable');assert.equal(new R.SaveStore({setItem(){throw Error();}}).write(s).error,'unavailable');});
+test('문자열 허용 낱말은 해당 구간만 제외하고 조사 결합도 검출한다',()=>{assert.ok(R.scanStrings);assert.equal(R.scanStrings({a:'마법 주문 배우기'}).length,0);assert.ok(R.scanStrings({a:'배우가 왔다'}).length);assert.ok(R.scanStrings({a:'연극 배우기'}).length);assert.equal(R.scanStrings({a:'제1막 · 골판지 숲'}).length,0);});
+test('그림 배열 행 길이와 팔레트 범위를 검증한다',()=>{assert.ok(R.validateSprites);assert.equal(R.validateSprites({a:{w:2,h:1,frames:[['.0']]}},['#000']).length,0);assert.ok(R.validateSprites({a:{w:2,h:1,frames:[['z']]}},['#000']).length);});
+test('생성물에 외부 자원 참조가 없다',()=>{assert.equal(/<(?:script|img|link|audio)[^>]+(?:src|href)\s*=/i.test(html),false);assert.equal(/\b(?:fetch|XMLHttpRequest|WebSocket)\s*\(/.test(html),false);});
+test('저장된 장면이 데이터에 없으면 손상으로 분류한다',()=>{const store=new R.SaveStore({getItem:()=>JSON.stringify({...validSave(),sceneId:'missing'})});assert.equal(store.read().error,'corrupt');});
+test('턴 경계 밖 입력은 다음 턴 노트에 전달하지 않는다',()=>{const s=new R.Session(box.DATA_ACT1);s.enter('battle_t1',0);assert.equal(s.input(.4),null);s.startInput('hero','hero_a1_1',0);assert.equal(s.input(.01),null);assert.equal(s.turn.judge.notes[0].grade,null);});
+test('가장 가까운 노트와 동일 시각 ID 동률 순서를 지킨다',()=>{let j=new R.Judge([{id:'later',time:1.2},{id:'early',time:1}]);assert.equal(j.hit(1.16).id,'later');j=new R.Judge([{id:'b',time:1},{id:'a',time:1}]);assert.equal(j.hit(1).id,'a');});
+test('빈 패턴 입력은 헛박이고 미입력은 없다',()=>{const j=new R.Judge([]);assert.equal(j.hit(1).grade,'stray');assert.equal(j.expire(2).length,0);});
+test('형식만 맞는 손상 기록도 복원 전에 막는다',()=>{for(const change of [{record:{}},{settings:{masterVolume:9,latencyOffsetMs:0}},{pendingRewards:{reward_mg_armor:'x'}}]){const store=new R.SaveStore({getItem:()=>JSON.stringify({...validSave(),...change})});assert.equal(store.read().error,'corrupt');}});
+test('명시하지 않은 검사 정책도 디자인 STRING_POLICY를 우선한다',()=>{assert.ok(R.scanStrings({a:'연기를 시작해요'}).some(x=>x.word==='연기'));});
+test('템플릿 치환 후 생기는 금지어도 실제 표시용 포매터로 검사한다',()=>{assert.equal(typeof R.auditStrings,'function');const findings=R.auditStrings({a:'{left}{right}'},[{left:'연',right:'기'}]);assert.ok(findings.some(x=>x.word==='연기'));assert.equal(R.auditStrings({a:'{name} 배우기'},[{name:'마법 주문'}]).length,0);});

@@ -1,0 +1,33 @@
+{
+  "baseSHA256": "8b96e3afbe140f8651838c9fdec47e5f390167bb098d52565205a96714eaef67",
+  "sha256": "ec113bfa2830ea210473c04bfbf94d4ccf8486d0b6ec063d84e60897b41f76f5",
+  "bytes": 8668066,
+  "publicReplaced": false,
+  "exportReplay": {
+    "baseSHA256": "7c29f33fa781a6812664013cc81eef244eb45904bbd0518a7e6473ff9b416808",
+    "sha256": "c423c31c7a96bc934a19075bc0d55cb2291ae6d1ee3f1e3edb749e68a2cce26c",
+    "bytes": 8665090,
+    "encoding": "Unicode copy ranges plus UTF-8 zlib hex insertions",
+    "operations": [
+      {
+        "copy": [
+          0,
+          8580496
+        ]
+      },
+      {
+        "insertZlibHex": "78da6d8e310bc2301085f7fc8a9bda144a0b82084a04171d1487ea260ec15e69a04d4a72518af8df3db46e6eefdedd7def89b284f3e6b45fcce64bb8b97ee890b0067d2373373482c7103b0ad0ea3b827560ec108905610072bcb635fa424899a9f55330c106824a55ed486dbfd33de69d1e5d245515d5e716fd919f0f1f7325e09fad9a6839df591972ca0f1973c1343214bf56dbce3d922414bdab5129957e4ba699478adec2e5ca6098866ffc4462ffb512af4cb2126f7b3e54b0",
+        "decodedSHA256": "98481f5f1db6e7b2b155ff137c05314c99c28a2143859c305cc82ce356e6df6e",
+        "decodedBytes": 251
+      },
+      {
+        "copy": [
+          8580496,
+          8580520
+        ]
+      }
+    ],
+    "privacy": "project-relative source metadata only"
+  },
+  "predecessor": "test-build-8"
+}

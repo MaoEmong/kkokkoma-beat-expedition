@@ -1,0 +1,9 @@
+import{readFile,writeFile}from'node:fs/promises';
+const root='game/verification/task412',read=async p=>JSON.parse(await readFile(root+'/'+p,'utf8'));
+const before=await read('before/story/cases.json'),after=await read('after/story/cases.json');
+const exception=c=>p=>c.scene==='interlude_g'&&p.prop==='prop_leaf_flying'&&((c.line===3&&['hero','mage'].includes(p.actor))||(c.line===4&&p.actor==='hero'));
+function stats(rows){const result={};for(const c of rows){const r=result[c.scene]??={intersection:0,minGap:null,pairs:0,exceptions:[]};for(const p of c.pairs){if(exception(c)(p)){if(p.intersection||p.clearance<8)r.exceptions.push({line:c.line,offset:c.offset,prop:p.prop,actor:p.actor,intersection:p.intersection,clearance:p.clearance});continue;}r.intersection+=p.intersection;r.minGap=r.minGap===null?p.clearance:Math.min(r.minGap,p.clearance);r.pairs++;}}return result;}
+const a=stats(after),b=stats(before),table=Object.keys(a).map(scene=>({scene,lines:after.filter(r=>r.scene===scene).length/3,captures:after.filter(r=>r.scene===scene).length,before:b[scene],after:a[scene]}));
+const violations=after.flatMap(c=>c.pairs.filter(p=>!exception(c)(p)&&(p.intersection||p.clearance<8)).map(p=>({...p,scene:c.scene,line:c.line,file:c.file})));
+const result={candidateSha256:(await read('after/story/results.json')).sha256,scope:'부장 최종 정정:66대사 정지 화면 양방향 마스크·8px간격',staticCaptures:after.length,violations,table};await writeFile(root+'/analysis.json',JSON.stringify(result,null,2));
+const csv=['scene,lines,captures,before_intersection,before_min_gap,after_intersection,after_min_gap',...table.map(r=>[r.scene,r.lines,r.captures,r.before.intersection,r.before.minGap,r.after.intersection,r.after.minGap].join(','))].join('\n');await writeFile(root+'/results.csv',csv+'\n');console.log(JSON.stringify({staticCaptures:after.length,violations:violations.length}));if(violations.length)process.exitCode=1;

@@ -1,0 +1,9 @@
+import{input,out,cdp,js,wait,key,menu,capture,manifest,events,ws}from'./eye366-lib.mjs';import{pathToFileURL}from'node:url';import{writeFile}from'node:fs/promises';import assert from'node:assert/strict';
+try{await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Network.enable');await cdp('Page.navigate',{url:pathToFileURL(input).href});await wait(350);await key('Space');await menu('newGameOrConfirm');
+async function setup(code){await js(`(()=>{const a=gameApp,s=a.session;a.overlay=null;${code};a.render.draw()})()`);await wait(30);}
+for(const act of [1,2,3]){await setup(`s.enter('act${act}_save',a.now())`);await capture('save-polite',true);}
+await setup(`s.enter('mg_armor',a.now());s.caption=null;s.state.party.hp=s.state.party.maxHp;s.grantActivityReward('reward_mg_armor',20);s.mode='result';s.deadline=a.now()+10`);await capture('reward-full',true);
+await setup(`s.enter('camp_act3',a.now());s.state.party.hp=s.state.party.maxHp;s.mode='result';s.deadline=a.now()+10;s.tell('camp_full',10)`);await capture('camp-full',true);
+await setup(`s.enter('act3_complete',a.now())`);await capture('complete-polite',true);
+for(const id of ['t1','t2','t3','t4','t5','t6']){await setup(`s.enter('battle_${id}',a.now());s.battle.phase=1;s.battle.transformed=true;s.mode='transform';s.resultStartedAt=a.now()-4.1;s.deadline=s.resultStartedAt+5;s.tell('transform_${id}_b',10)`);await capture('transform-name-consistent');}
+const textErrors=manifest.flatMap(m=>m.text.filter(n=>n.visible&&n.id!=='recordbody'&&(n.scrollW>n.clientW+1||n.scrollH>n.clientH+1)).map(n=>({file:m.file,...n}))),runtime=events.filter(e=>e.method==='Runtime.exceptionThrown'),external=events.filter(e=>e.method==='Network.requestWillBeSent'&&!e.params.request.url.startsWith('file:'));await writeFile(out+'/results.json',JSON.stringify({textErrors,runtime,external,captures:manifest.length},null,2));assert.equal(textErrors.length+runtime.length+external.length,0);}finally{ws.close();}

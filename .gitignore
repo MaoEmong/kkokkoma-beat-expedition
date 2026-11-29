@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.*
+api_notes.md
+.pixel-office/
+.codex/
+patches/_builds/
+.build/
+*.log

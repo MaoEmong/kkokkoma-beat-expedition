@@ -1,0 +1,1549 @@
+[
+  {
+    "kind": "portrait",
+    "key": "portrait_hero_brave",
+    "path": "art/portraits/portrait_hero_brave/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_hero_brave/pixel-1x.png",
+    "sha256": "f51c5ab470657689eae823e0c1a7cc1f3cd7802b7c58a6abe7abfbdd08e66a05"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_hero_teary",
+    "path": "art/portraits/portrait_hero_teary/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_hero_teary/pixel-1x.png",
+    "sha256": "cd04f6ca202bc7d52fc0667ca436b6abe724a33d502d78e07db572f29255fc74"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_hero_tense",
+    "path": "art/portraits/portrait_hero_tense/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_hero_tense/pixel-1x.png",
+    "sha256": "3fe126d511450870ae27a13c7c27ec4fa4f2f04462788e243642c586457f89bf"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_hero_wince",
+    "path": "art/portraits/portrait_hero_wince/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_hero_wince/pixel-1x.png",
+    "sha256": "56a0e7bd3c1babcc3cff28b450b06cb599742056ba442462ddc66553d976125b"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t1",
+    "path": "art/portraits/portrait_t1/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t1/pixel-1x.png",
+    "sha256": "6fca68c6a7de739626424cf67bcaaf6bf1d80a16d0125434c1db2ba73be028f2"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t2",
+    "path": "art/portraits/portrait_t2/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t2/pixel-1x.png",
+    "sha256": "acac942048de70244914a5627698e80e5028814fcc9b4ab687f5c8764dad1479"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_mage_brave",
+    "path": "art/portraits/portrait_mage_brave/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_mage_brave/pixel-1x.png",
+    "sha256": "63211d54f12aba4a03ecd14185db683c9032e9e7291a3867f019dfd96b63af9d"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_mage_teary",
+    "path": "art/portraits/portrait_mage_teary/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_mage_teary/pixel-1x.png",
+    "sha256": "63ffd5335ab41898bf707f8c9b6ac21f668e830d6965935916d6e6862307430f"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_mage_tense",
+    "path": "art/portraits/portrait_mage_tense/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_mage_tense/pixel-1x.png",
+    "sha256": "3014a71a7f4ce0e1dddfef07f52106738ee71caace7dbbdcdc97f51c23433ad3"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_mage_wince",
+    "path": "art/portraits/portrait_mage_wince/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_mage_wince/pixel-1x.png",
+    "sha256": "e5da8099db438933a88bb157c8b3c832d457ed0f46dc91f9c5e2dabbe95d4c1c"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t3",
+    "path": "art/portraits/portrait_t3/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t3/pixel-1x.png",
+    "sha256": "18bd95565783af4b9560528d2a2231a735ea3b91e350ed1888ba5b90fed8525f"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t4",
+    "path": "art/portraits/portrait_t4/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t4/pixel-1x.png",
+    "sha256": "706802dad0d667f8abedee2628fa4a213d4c0fb78c4909c958030216902f74eb"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_healer_brave",
+    "path": "art/portraits/portrait_healer_brave/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_healer_brave/pixel-1x.png",
+    "sha256": "e1527a31b4251eacc3f33e90f519aa3523c5608a059d87d87705175169db2258"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_healer_teary",
+    "path": "art/portraits/portrait_healer_teary/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_healer_teary/pixel-1x.png",
+    "sha256": "1509be483419fe6a65310dceaa8ba6d05545b92827360f6ddd98790de3e2c28b"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_healer_tense",
+    "path": "art/portraits/portrait_healer_tense/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_healer_tense/pixel-1x.png",
+    "sha256": "1bd3e4440e5158725e891563a21366c7dfee645fb2f0e299d8291ddb4ed36299"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_healer_wince",
+    "path": "art/portraits/portrait_healer_wince/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_healer_wince/pixel-1x.png",
+    "sha256": "2b3789ea7638b96280702044b2817d7ea3282f96da22446bf9431cee383f166f"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t5",
+    "path": "art/portraits/portrait_t5/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t5/pixel-1x.png",
+    "sha256": "a1235d549e896abf66ff94fa04c4bc671abbf1fef92b508e06a23e2c3b475c84"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_t6",
+    "path": "art/portraits/portrait_t6/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_t6/pixel-1x.png",
+    "sha256": "0fe4c1913c71c10cdc95a8b62a34a73808c419b0ddf78534aa6fa9719ad1f856"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_boss",
+    "path": "art/portraits/portrait_boss/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_boss/v2/pixel-1x.png",
+    "sha256": "9c20a25c5e94286cc63eb8056a17d46afc31e0ec415f3c7c4152e0f1275f8355"
+  },
+  {
+    "kind": "portrait",
+    "key": "credit_t5_lv1",
+    "path": "art/portraits/credit_t5_lv1/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/credit_t5_lv1/pixel-1x.png",
+    "sha256": "a2e2f4837064b83239ef21ab855e2a39dab2ac93e1b81dfa5911db6263bc195f"
+  },
+  {
+    "kind": "portrait",
+    "key": "credit_t5_lv2",
+    "path": "art/portraits/credit_t5_lv2/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/credit_t5_lv2/pixel-1x.png",
+    "sha256": "9416ea484d1936409fbf809f96c60d73afffad404cff415ea259680add09c702"
+  },
+  {
+    "kind": "portrait",
+    "key": "credit_t6_lv1",
+    "path": "art/portraits/credit_t6_lv1/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/credit_t6_lv1/pixel-1x.png",
+    "sha256": "a33cf1154fc4a3a98f60aeb79bc28cfaa4dd0a676ca499e408c739554d85c3e4"
+  },
+  {
+    "kind": "portrait",
+    "key": "credit_t6_lv2",
+    "path": "art/portraits/credit_t6_lv2/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/credit_t6_lv2/pixel-1x.png",
+    "sha256": "1bcbbdcfb8885212ce29071019e2a79602288d10007244f6cdd77120615103fa"
+  },
+  {
+    "kind": "portrait",
+    "key": "portrait_boss_smile",
+    "path": "art/portraits/portrait_boss_smile/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/portraits_aether/portrait_boss_smile/v1/pixel-1x.png",
+    "sha256": "c74a897b787fe314d5f3b9a28f5ec81abbf61119101c244393a7fde84dbe893d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_boss",
+    "path": "art/photos/photo_body_boss/frames/hold.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_boss/v2/frames/hold.png",
+    "sha256": "bd97212f47c0ee585f60b2fd048162fedebd4b0204b53c7d3bab7b7f146fe624"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_boss_cape",
+    "path": "art/photos/photo_body_boss_cape/frames/baton.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_boss_cape/v1/frames/baton.png",
+    "sha256": "c52b93eb3e8f6a45e9c0518bb3df4b5b7a55942792ce2f044fee900d07a2b379"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_boss_cape",
+    "path": "art/photos/photo_body_boss_cape/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_boss_cape/v1/frames/link.png",
+    "sha256": "4ec9cff9850503802bd9429bc44d71fcdce9ec9d3950a90dbbf5aa156ce92b3c"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_boss_cape",
+    "path": "art/photos/photo_body_boss_cape/frames/up.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_boss_cape/v1/frames/up.png",
+    "sha256": "31dd8469e58dfc32525b6f99f1dba9a0e255e8b3bab37d398200180005d44868"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/link.png",
+    "sha256": "377a1d6ede2b3303acce96f658397ad7b97b1b80c71df7345ee0ddf51bab8129"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/up.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/up.png",
+    "sha256": "1399681d9c467af9679d78b99fd4b97fa54ec11ed0dd6963cd06d41124317a18"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/sitsleep.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/sitsleep.png",
+    "sha256": "175261db5662267b918cf0a0b39f21178340a6cf56ff05409dcb3a95310c4850"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/paint.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/paint.png",
+    "sha256": "e0136344836f26568ef5b3089e7c5214a7f0d608cc416a8721d198dd33ffa084"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/hold.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/hold.png",
+    "sha256": "0d80ea5b607d1d21f116593da871755468ff48a66a62b53f4f5e5df2828ad7e8"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/stand.png",
+    "sha256": "b005626aa541707a471e55a070e02ccc7ae6a9aa8b6b4158d2bee5638729aa56"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/lift.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/lift.png",
+    "sha256": "1399681d9c467af9679d78b99fd4b97fa54ec11ed0dd6963cd06d41124317a18"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/shake.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/shake.png",
+    "sha256": "602cf5a1a758d8e51e48dca54bdd4fd0aaa311a5faf496fcd42b807677de08f2"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/v.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/v.png",
+    "sha256": "cf211a9f451cac8d58d76caf7f221579692436cff2c06e56f2e07dee64a59a83"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_healer",
+    "path": "art/photos/photo_body_healer/frames/vv.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_healer/v1/frames/vv.png",
+    "sha256": "602cf5a1a758d8e51e48dca54bdd4fd0aaa311a5faf496fcd42b807677de08f2"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/link.png",
+    "sha256": "79b68115e0e2083ea6e2e04637f5b39d662f9aa681398fdf039029fe0c44e161"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/sitsleep.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/sitsleep.png",
+    "sha256": "744784f48c213c4ae41ba37b086b874425f4a26c047de878ff4fc014c464661a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/paint.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/paint.png",
+    "sha256": "c9692c41b50ba1001e99a0ea70c2a12e171293ab463061b53902d2695c0679a2"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/stand.png",
+    "sha256": "71a7ee4783b320dc20512a1d22b3716abcbf1cad6ed5b9dded6bff2c885e1a77"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/lift.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/lift.png",
+    "sha256": "3b132aa1f8311eca5576976b820beaf6c1dd38ef9f9dd9b2116788ee0ebd58f6"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/shake.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/shake.png",
+    "sha256": "76b6a8810c312034d6e83af041f89a1a57fc1aff9f575c45c1de93b8900a16a1"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/v.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/v.png",
+    "sha256": "6d49ed773ed9d7c085c0475871564b57c29ea42b4481a03d6ca3490867e76ee8"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_hero",
+    "path": "art/photos/photo_body_hero/frames/vv.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_hero/v1/frames/vv.png",
+    "sha256": "652513cf83629a8672d1dd2f383adb447a3f0d9d0771047db935f6accfbae79d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/link.png",
+    "sha256": "660df6b585ffaf59fc43f5dc554315aad0881a4a0805e234b9307b0d1fe76db4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/hold.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/hold.png",
+    "sha256": "bb8b05a9ca4f5d4e98fcaad7b4a2ff680d8ddeec18646b7b0bae29c0a67f8e1e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/stand.png",
+    "sha256": "db13628bb729e703462673fd65d690d41d0b9e9c7210db9e8ec670352662b2f0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/reach.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/reach.png",
+    "sha256": "879ca51c06a96f66ee23aca251538ba963be9457f0e5a475d2449703baba89e1"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/v.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/v.png",
+    "sha256": "3e8e877a804be9bb48dd5a568a2f4fa51730e3828461756001a9487d35c0ed1e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_mage",
+    "path": "art/photos/photo_body_mage/frames/vv.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_mage/v1/frames/vv.png",
+    "sha256": "e8781c14fb0e00ec657046ae6c994d6f6d0d841cb586c1b7ebd0e859abbbc39f"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t1",
+    "path": "art/photos/photo_body_t1/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t1/v1/frames/link.png",
+    "sha256": "33633ed00413ec399fdbbead88efc90d60653fd04eeef098312a92775224271c"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t1",
+    "path": "art/photos/photo_body_t1/frames/hold.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t1/v1/frames/hold.png",
+    "sha256": "a7487e5e95afed34df6a651a6c551182a70067a9c75a0fa73f3c6562b6c7b7fa"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t1",
+    "path": "art/photos/photo_body_t1/frames/tape.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t1/v1/frames/tape.png",
+    "sha256": "2c59cb0533468708b30b32b2a7508e67b4d7d3dbdad918d6f6f93dfbdfb56126"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t1",
+    "path": "art/photos/photo_body_t1/frames/point.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t1/v1/frames/point.png",
+    "sha256": "8e6a33584cfde9e5c65454623501dfde23a74e2e81558896d9832e2f658e10b0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t2",
+    "path": "art/photos/photo_body_t2/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t2/v1/frames/link.png",
+    "sha256": "44b5aad5352049252aab4da5524ec1981c23cd0d451e30c962b8c32b1c1dd5e3"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t2",
+    "path": "art/photos/photo_body_t2/frames/paint.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t2/v1/frames/paint.png",
+    "sha256": "25cf51f1b1a6065c532ca1b006e394eca54b2c3fca888b69df30d7a7ad301257"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t2",
+    "path": "art/photos/photo_body_t2/frames/hold.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t2/v1/frames/hold.png",
+    "sha256": "d953858718bc711d7ca74c690bc8fdd757af51d9d11c9b18bd168cd3a1288299"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t2",
+    "path": "art/photos/photo_body_t2/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t2/v1/frames/stand.png",
+    "sha256": "11303ac4727a543acdbeda3ad8d56a20c94333a383c614691bda4683c7c98750"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t3",
+    "path": "art/photos/photo_body_t3/frames/support.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t3/v1/frames/support.png",
+    "sha256": "2062dfb2f840dedcfb2b6ed4e309864c6d1024fc18212cff9b6fd5323c33d5c0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t3",
+    "path": "art/photos/photo_body_t3/frames/underarm.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t3/v1/frames/underarm.png",
+    "sha256": "4c6ff07b9984ec0acc2bea73ad10e28b86c402ff6d00d27cda3a382ae1ebcf1a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t3",
+    "path": "art/photos/photo_body_t3/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t3/v1/frames/link.png",
+    "sha256": "e3b81e860294a9b396a90d6162829656a13fa0848443b6a6a28f8343c3e7b30b"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t3",
+    "path": "art/photos/photo_body_t3/frames/point.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t3/v1/frames/point.png",
+    "sha256": "96f4816f8ffabef44bbdc1ae893b53d3e7ef96afa83f4631490512203b90e04d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t4",
+    "path": "art/photos/photo_body_t4/frames/shoulder.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t4/v1/frames/shoulder.png",
+    "sha256": "317f6883ae64480a90fee78bc8e92aee9b2af74cc5fb75ef5c472f8efc62148e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t4",
+    "path": "art/photos/photo_body_t4/frames/baton.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t4/v1/frames/baton.png",
+    "sha256": "20d16b61213c028356bd48d58b53e613c9cfe896da4c66dd0bdc172e03eed921"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t4",
+    "path": "art/photos/photo_body_t4/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t4/v1/frames/link.png",
+    "sha256": "099a7d8c33ff8bde9aa93285adfefb95619c4157d078d31e03ea3f569b7b710a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t4",
+    "path": "art/photos/photo_body_t4/frames/paint.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t4/v1/frames/paint.png",
+    "sha256": "17e811e7d0f0bb455cb56ed10f7868c190e50589ab214c164d97a72c317361c4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t4",
+    "path": "art/photos/photo_body_t4/frames/tape.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t4/v1/frames/tape.png",
+    "sha256": "e50ed901ee0bf23cb53d5ba9120a5c117c09373d262a0ec1d61b482b7e56155b"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t5_blanket",
+    "path": "art/photos/photo_body_t5_blanket/frames/pillow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t5_blanket/v1/frames/pillow.png",
+    "sha256": "051899b7165425a95d8715934d2e5db4781ac107a1dc1607bbfa58807d72edfe"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t5_blanket",
+    "path": "art/photos/photo_body_t5_blanket/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t5_blanket/v1/frames/link.png",
+    "sha256": "1059eae6551ef25e785f860fccbc9566ebd07696c343f94db789a77c009987c4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t5_blanket",
+    "path": "art/photos/photo_body_t5_blanket/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t5_blanket/v1/frames/stand.png",
+    "sha256": "efcc63452d41ca0f9b2885f27822fc4b31e1d6c13ca576ca942bde36f9085115"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t6",
+    "path": "art/photos/photo_body_t6/frames/trapped.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t6/v1/frames/trapped.png",
+    "sha256": "484a3c6d56d8966231789be8b0569f2e7745e18bdd2969f26a25a8096031be62"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t6",
+    "path": "art/photos/photo_body_t6/frames/link.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t6/v1/frames/link.png",
+    "sha256": "86a261b3ad568c897d74f00eaf419fa2ec50ac7b4cafa8149cad22c08fe64b4e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_body_t6",
+    "path": "art/photos/photo_body_t6/frames/stand.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_body_t6/v1/frames/stand.png",
+    "sha256": "a283e1ecd46318bf8a46097fab63d7789b4e4e2f151545ef88f9077710c54b0b"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/bow.png",
+    "sha256": "bd4814128c773b8e3419a8f9c5488386fbc971f2dd1215643bc981629a64f05d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/bowtop.png",
+    "sha256": "bd4814128c773b8e3419a8f9c5488386fbc971f2dd1215643bc981629a64f05d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/surprised.png",
+    "sha256": "818408d533ae00143c91d3cd410b8b3d6ab965736f2fa8d4c98c5eeda47a4d8b"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/side.png",
+    "sha256": "9beca61b75a4a50d96f3767762b7fea4a633043d923c3dab3aacd37c7d9247b3"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/sneeze.png",
+    "sha256": "27a406f6dd9b15344131abb8775af3ec6c17d5d14d1241ffb5f0ff722cc801c9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/sleepy.png",
+    "sha256": "d11c55fd645957e6c544f569dab5c42e699ffecdbb58337b88a4f13db7467ef0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/grin.png",
+    "sha256": "5cc6b6f2f5b663489e929cbe27b97cdb9f4776b7d8c925446c1644fc7a69753a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/shut.png",
+    "sha256": "19fb643f8ef27140729a92734f92c0fea6a69d0df01583ad9b3250bf16c27c79"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/strain.png",
+    "sha256": "fc0db23bef38f9c61bfb84249904e24fe381ff3db7ce11a4b6af89257722eb42"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_boss",
+    "path": "art/photos/photo_head_boss/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_boss/v2/frames/smile.png",
+    "sha256": "51988c6ee4b4d8f1afc2e1b9182add013ab74bebb46548e2a8f256104841f9e4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/bow.png",
+    "sha256": "34bf1b7f308e1e686211f55d7a23d392dbadf5b37df6250d368493a3c919fdda"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/tongue.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/tongue.png",
+    "sha256": "150e9ee9749ff218319a07752951ee9c61b82a2a40fc7b263649964cfe366c81"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/bowtop.png",
+    "sha256": "34bf1b7f308e1e686211f55d7a23d392dbadf5b37df6250d368493a3c919fdda"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/surprised.png",
+    "sha256": "94458a556c26ffe6ca1ea0484ddadf6ba8437f09fe31c1e011c9e871cd59da2a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/lookup.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/lookup.png",
+    "sha256": "4d85a534051cd4d5a6255ee270121403d06e56fbd0a20d548d5a7c8f5a32dcf8"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/sleep.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/sleep.png",
+    "sha256": "67a5a6961f8823da14df4bcecd18be784501e17bdff3b1c2374806705242bf27"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/puff.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/puff.png",
+    "sha256": "c0acb8e8c780f62beda1d2e97a1d48d01cb55d10c1ac16bc85d86cd016eefe99"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/side.png",
+    "sha256": "a17cb91eb6b549743c7066c2f9852592978646c30678dc55f372591310b3ee9f"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/grin.png",
+    "sha256": "de7bb1cc3d22249b391bad3f5d6c656b507bcfda4117d60e1925d04be7a28de0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/shut.png",
+    "sha256": "ee2985a9bc2fd4ad4e2850c15d3acd786021a58c1c3a7113a15772adfc3985c9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_healer",
+    "path": "art/photos/photo_head_healer/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_healer/v1/frames/smile.png",
+    "sha256": "4f6efb1e710498db7e6b0d8579d56cca63069640cf42d9ac9ed3841cfefdad90"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/bow.png",
+    "sha256": "6fd9df53b432d63d821682d0cbf7dcbd5492d7cb9f97ba331ac3a31672485555"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/tongue.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/tongue.png",
+    "sha256": "0de574c5fe45e5fe0b4da1c9d3361eb49b6014661039da8ae1de7f8b0a1b0e65"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/bowtop.png",
+    "sha256": "6fd9df53b432d63d821682d0cbf7dcbd5492d7cb9f97ba331ac3a31672485555"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/surprised.png",
+    "sha256": "0c73ba3298bbe3455289c86cbc3f91a070f8625111b8ebad26b293653fd46bc5"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/lookup.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/lookup.png",
+    "sha256": "4d6d895e6e2a28744674180a1fcc9278ff594040f2c84ab396cc50988c0c9602"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/sleep.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/sleep.png",
+    "sha256": "3524f4ba4519f0a4ffcf0e99b4a9020088579e01d8b639c02f5a639c0972113e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/puff.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/puff.png",
+    "sha256": "3869f9bdccee579853875b2b8508eb69f77af9923fec4a42c0c2a3f01a3d2c9f"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/side.png",
+    "sha256": "5d8a5edf8591c2691988cb79069eaec78962702fa36a4830050f1d0ac35a3391"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/grin.png",
+    "sha256": "562e306da3d1eed0e5fd47ec2c0cf491909b7b67997167417e75962ebe422b34"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/shut.png",
+    "sha256": "aca4cd7a222c8a9136f69df175c4222571c2433b17f560c51bf9d4a01559adf1"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_hero",
+    "path": "art/photos/photo_head_hero/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_hero/v1/frames/smile.png",
+    "sha256": "bbce517a0dc2462b6bfaeb52829a1524d5d8a1aa9591b3ddc90bac46a425ef5f"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/bow.png",
+    "sha256": "6cde196287e5d8370e2d6fac3ea7bebe7635fa1f4900a3b95b14784474c5c2de"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/tongue.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/tongue.png",
+    "sha256": "9378f2e3847ba4a08f10d1ed412169ef2dec8cdda2c61edf90d0d2442bd8b54d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/bowtop.png",
+    "sha256": "6cde196287e5d8370e2d6fac3ea7bebe7635fa1f4900a3b95b14784474c5c2de"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/surprised.png",
+    "sha256": "217a9485f6cb25cd5fa336110b2219b983bdb199ca8a9b52ffceb860765cca6d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/lookup.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/lookup.png",
+    "sha256": "ccf241b3e969ec0c1d1219a217c35608c258833be75f25a4c215ec1cb255497e"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/sleep.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/sleep.png",
+    "sha256": "75201769dae0e2355e2cb5cc91f05c2856a9130cdffe1cf9467ba84f27a429e4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/puff.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/puff.png",
+    "sha256": "78d3ab77b5741b823ae12ed9d11350640e83eced53eb5169342cedb53094f747"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/side.png",
+    "sha256": "feb401219e936b640a8a8a38395949347ff8a926cc4ea249aa7624595aa074cf"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/grin.png",
+    "sha256": "039cbda0e49c305e3a774d9edb9936608db0bf170ca9862c63d957d3a0b6b461"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/shut.png",
+    "sha256": "e3418a35d5f39acdb1e606f0f9958270fcbdd3e7d15232afdbaaae7b5b0ac788"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_mage",
+    "path": "art/photos/photo_head_mage/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_mage/v1/frames/smile.png",
+    "sha256": "edaed078bb4dbbe4cb48b111d563657326c9e928d1505c976dfb899f0a8ac310"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/bow.png",
+    "sha256": "74cceec854b128e3e38ef0f174996d9e1007f8d140f2c8e2680984b816933af1"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/bowtop.png",
+    "sha256": "74cceec854b128e3e38ef0f174996d9e1007f8d140f2c8e2680984b816933af1"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/surprised.png",
+    "sha256": "fe22e784d8c25a526117f3738a8834a73662831245ff8ca37f6daf2bc922e4ed"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/side.png",
+    "sha256": "9f80c9c195d83dd01d10625485a108ac04a676c18e3a6b19405bdc60e2f85855"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/sneeze.png",
+    "sha256": "0242bfc04929fb0ca87eb4b43a60560d361c35c20e9dbcef27005b96e0114df5"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/sleepy.png",
+    "sha256": "63722dbd3c6b2b2a74aeacec1f9b640d7cd514af9ef5c409b497cae434e56f13"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/grin.png",
+    "sha256": "8bb76bb5c4a924ca521f51c494c9312d173064a972f74f3082c683a896608619"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/shut.png",
+    "sha256": "6bdb46b6e503edf3ee1885e5fbfad97af75a8cc4a503009d0b2e508783b68609"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/strain.png",
+    "sha256": "5fbfb05ddda37f2a440b89ff25925fa95d7b58ff75a3a438425c7d0ddba21143"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t1",
+    "path": "art/photos/photo_head_t1/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t1/v1/frames/smile.png",
+    "sha256": "c29d43d779ee3463db0e16640a80aa95b233e0212d560cd29f5705739bae3005"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/bow.png",
+    "sha256": "50f9d69cfc1afa7f66a3bed5d609698072a6832e4181112113ecd95da97983c2"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/bowtop.png",
+    "sha256": "50f9d69cfc1afa7f66a3bed5d609698072a6832e4181112113ecd95da97983c2"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/surprised.png",
+    "sha256": "2020a92c75f6360c460037315e6a475a914e0034f14b5f64e3de61e8fd0697ff"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/side.png",
+    "sha256": "bac967a816e94b387b4f20d52f9a718823242f0ee9f07bede33ca1110dbc38cb"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/sneeze.png",
+    "sha256": "f6a7a53efca8b9d0d561c8f5820cbec3948c1b15f864703e5d3dc0110d8ab509"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/sleepy.png",
+    "sha256": "b1d33a598b98bcba2b4a2ddb70972aac15a06ec4b08bdcec15e00fdc8be5b5d7"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/grin.png",
+    "sha256": "3a0b4cbc42775bf19a4e36263fc72ad2db937933447eed6208743dab0fd01548"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/shut.png",
+    "sha256": "6a24887e01af5fe24932b802e6c8b51a0f34b97ca0e35cfd070d557347d1b055"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/strain.png",
+    "sha256": "2a44ea376fd3006328301df3b7cbe0f001a2e7cfdcc50857124e446940fa73dc"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t2",
+    "path": "art/photos/photo_head_t2/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t2/v1/frames/smile.png",
+    "sha256": "fab0cdb25de1e6f952976eb6b7e81e88ca870a3061e5c2a571d7baca9028ee5c"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/bow.png",
+    "sha256": "34707a288d4e871857529346a42c1d78ae9c5a508ba1b6d644aa19f889604460"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/bowtop.png",
+    "sha256": "34707a288d4e871857529346a42c1d78ae9c5a508ba1b6d644aa19f889604460"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/surprised.png",
+    "sha256": "9a0726c5919fb49613e0134188b0ee50d618bbf3e1391f7a197f1225a95a366f"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/side.png",
+    "sha256": "dc7b1cc008432ebc4c54f62dfec214d99d7f692e727bc8a492539a1738762edd"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/sneeze.png",
+    "sha256": "364f16259603eb37b75a40448efec67012526c3d3c3e72d597b2a5d5d2aa8796"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/sleepy.png",
+    "sha256": "eee9b7eebef1c3aef2e2cf3a3d40ad69ec49329277e8463975c06d8ef6e4a8af"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/grin.png",
+    "sha256": "693d8d63bb6ce3c4e1aeefaf4308c54ce4e51baec1bcfb7d1f73af101ef33f95"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/shut.png",
+    "sha256": "a9517b8e541adbb4735bb7cd57e8029288aaf849136909249c0bd0c1a2b43747"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/strain.png",
+    "sha256": "15217af6a6fb26040c2964fc153d4bff812e22ec32c7ffee4fab15d95a25a72d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t3",
+    "path": "art/photos/photo_head_t3/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t3/v1/frames/smile.png",
+    "sha256": "8e4921f301ee6830770bf412c9771b63dd7a75ec529958631abfe4641da67cb5"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/bow.png",
+    "sha256": "d434b35e39f8f5ac9f1010b31b7b6a0691de6ab048b24057fa92d7af7f56e5e8"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/bowtop.png",
+    "sha256": "d434b35e39f8f5ac9f1010b31b7b6a0691de6ab048b24057fa92d7af7f56e5e8"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/surprised.png",
+    "sha256": "3e44213a7bb45f2c5170be3b8ac9bd34a4fe0f93bdc31b5458dfb398b9d0dd64"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/side.png",
+    "sha256": "27f6cccf6edd1d52a5a116c360df0ba04c6ef95f505c3a70546eb92895bd584c"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/sneeze.png",
+    "sha256": "8f704313a0ed23abd351f0fc6a6f89f69f9baea70f17f0ccdd2b3334f30ba332"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/sleepy.png",
+    "sha256": "378afc667f9c1aaa043191ff33404fb85195f3a8e2402ea66f0ec22233702376"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/grin.png",
+    "sha256": "e99726aae94121f52e48e0a6986b27a37c9abd76e56c90b780ec8caa451106dc"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/shut.png",
+    "sha256": "4fc08a506efa3dc2b886c183707444f17bf73179780346a52b13f98cb75cccfa"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/strain.png",
+    "sha256": "b574b4cf1ffb7fbbbb831cee4c3a638e2598c4850f70e0f2fbb36f0f90e0e5d5"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t4",
+    "path": "art/photos/photo_head_t4/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t4/v1/frames/smile.png",
+    "sha256": "4c5e25adb6a17478b4d8e5720208e19254b3a7641a4dfcacfa77afb912e024f0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/bow.png",
+    "sha256": "255931b2a6fe117f9389e7e6d721a6ede89cacd981495a5792dc623df36496f0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/bowtop.png",
+    "sha256": "255931b2a6fe117f9389e7e6d721a6ede89cacd981495a5792dc623df36496f0"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/surprised.png",
+    "sha256": "342f58960fdfb0c2152403cc2c20bdea8cbda7879ce735b629cc32c6f1397a37"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/side.png",
+    "sha256": "b85f6812ce1d052c3f0d295c70154fa1f9145d8952ce69270a34b71c4241aad6"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/sneeze.png",
+    "sha256": "e44a6e413c0fb4d03f0c966568153f080b2acdc52207d32cab31c999d695383d"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/sleepy.png",
+    "sha256": "878b2fbef014347011b40f4adef4770dede0401fb702e253cd1ab62afeecb1d9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/grin.png",
+    "sha256": "3e4b61b92d4542d6b7f2544acc6f9cf9ec647f9fe5c14e0865269941275fb29a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/shut.png",
+    "sha256": "fa40a9ceb2eaa53d99c2b39a8760fa9ee2e0f4f94c3b2f27e20b14b0de79fe3b"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/strain.png",
+    "sha256": "9a09a8c52565fb78a4385b5221479149c6da392ad6442bc41169965c1c64212a"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t5",
+    "path": "art/photos/photo_head_t5/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t5/v1/frames/smile.png",
+    "sha256": "d92f936b9eb24665246496db81e5cbbca351387a673153b50459a57850846232"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/bow.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/bow.png",
+    "sha256": "fdaebf7543f85dc5302bda10a8112d9bd6a43ec10d1360fa1820146930081df9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/bowtop.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/bowtop.png",
+    "sha256": "fdaebf7543f85dc5302bda10a8112d9bd6a43ec10d1360fa1820146930081df9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/surprised.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/surprised.png",
+    "sha256": "13c8efd887cdf25862435a85927ca81fe401f16f1de8e34cfc115622a36fba06"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/side.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/side.png",
+    "sha256": "7ec7988add0a42ac235fbc97983cd4302f1eddae635848e463648ce145a6d4f9"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/sneeze.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/sneeze.png",
+    "sha256": "23c382a66e930c2319bc35c7cc6d826e941a6ff27e0e2571fa6e21291ef77e16"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/sleepy.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/sleepy.png",
+    "sha256": "9b0e89fa3639f9f82e6148559bed6b75a484035ddc9613d72fca73855f9e2fc4"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/grin.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/grin.png",
+    "sha256": "588a44a8cc287b2cfe011ca1d42576710ca109c8c172a1e0b720166a3be13454"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/shut.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/shut.png",
+    "sha256": "f5eac04e80c381e7eb793546640697bc8e0d1796a7ab049b31a059bcd906b8d5"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/strain.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/strain.png",
+    "sha256": "a04023e4ac4596c45bb85df124521c3d7b08a1db40c9e73b78dda2270a3e7ee7"
+  },
+  {
+    "kind": "photo-frame",
+    "key": "photo_head_t6",
+    "path": "art/photos/photo_head_t6/frames/smile.png",
+    "source": "docs/visual-reference/aether/gen_v3/photos_aether/photo_head_t6/v1/frames/smile.png",
+    "sha256": "5ce4995deb0d0ae10271ddbe2321b2c604204238b585db1aeb178321f36935ae"
+  },
+  {
+    "kind": "ending",
+    "key": "group_perfect",
+    "path": "art/ending/group_perfect/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/ending_aether/group_perfect/v2/pixel-1x.png",
+    "sha256": "700557f5f9e2735db84c314da7478e5852c6317d2c4b8d45ef263dbfb5af96bf"
+  },
+  {
+    "kind": "ending",
+    "key": "shutter",
+    "path": "art/ending/shutter/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/ending_aether/shutter/v1/pixel-1x.png",
+    "sha256": "cc93f910e0873525d0a816e223a683bed4bc3f15e237a7296327d4438ea14e5c"
+  },
+  {
+    "kind": "ending",
+    "key": "group_miss",
+    "path": "art/ending/group_miss/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/ending_aether/group_miss/v1/pixel-1x.png",
+    "sha256": "996c2729434a1557f3375728ee6af2481427aa740a5f033805ad52971516e9de"
+  },
+  {
+    "kind": "ending",
+    "key": "ending_bow",
+    "path": "art/ending/ending_bow/stand-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/ending_aether/ending_bow/v1/stand-pixel-1x.png",
+    "sha256": "e37e6b6dfa17b02d79be3391fdb4c44292cde8871d148dcdc2c033c64ebae6e0"
+  },
+  {
+    "kind": "ending",
+    "key": "ending_bow",
+    "path": "art/ending/ending_bow/bow-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/ending_aether/ending_bow/v1/bow-pixel-1x.png",
+    "sha256": "964bcde64ca5c0cd584e60d72d20ae692267752915a0f66bb6d12a23fbdf7890"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_p1",
+    "path": "art/credits/prep_p1/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_p1/v3/pixel-1x.png",
+    "sha256": "69a8f45eaff13ac89fec54acc0fa215e60067579d7bad975485c0a648a51fa2a"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_p2",
+    "path": "art/credits/prep_p2/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_p2/v1/pixel-1x.png",
+    "sha256": "56ee562c8c95166dac816cd55fec05d54fbfa3af7451b237865f7f93927e0586"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c1",
+    "path": "art/credits/prep_c1/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c1/v1/pixel-1x.png",
+    "sha256": "edd5126d349df3b6c47a9ea31edec2109ee8f459e1c2c911583bd30f5688e61b"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c2",
+    "path": "art/credits/prep_c2/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c2/v1/pixel-1x.png",
+    "sha256": "a130b8e9ae7952683de35388f9f5f11188ad4f5f18fbc584c0ac3b58d266aaef"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c3",
+    "path": "art/credits/prep_c3/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c3/v1/pixel-1x.png",
+    "sha256": "e5d3481ae67f5c14ae5410cd28f0af45649fb03e1ccc2e3c5b060a154c00636d"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c4",
+    "path": "art/credits/prep_c4/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c4/v1/pixel-1x.png",
+    "sha256": "bcd66ebf509bef81c4f7b7bc6b3d109e9d420879210ad3d880b85b8b52d33f53"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c5",
+    "path": "art/credits/prep_c5/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c5/v1/pixel-1x.png",
+    "sha256": "ecb1d33b407a2115fe678d8976e9402cdfb65f737c1e5590ece43dec4929e8e7"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c6",
+    "path": "art/credits/prep_c6/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c6/v1/pixel-1x.png",
+    "sha256": "d6413d8e03cf24deabaf7dba1273fef07a85d9495814d6a2a35b69459e9db512"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c7",
+    "path": "art/credits/prep_c7/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c7/v1/pixel-1x.png",
+    "sha256": "606706e2efb69b2ddd73f194c1867b728937eae70be5ff5d1add8d6e0e480abf"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c8",
+    "path": "art/credits/prep_c8/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c8/v1/pixel-1x.png",
+    "sha256": "143980f034824645964cc36ac59cdef15ab443018b43abece6e4c7b639ceed84"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c9",
+    "path": "art/credits/prep_c9/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c9/v1/pixel-1x.png",
+    "sha256": "f9884d8b5b0b5ffb49152725dc09001674aeb984a16297b4ba46b374e3b1c863"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_c10",
+    "path": "art/credits/prep_c10/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_c10/v1/pixel-1x.png",
+    "sha256": "76e74b6a6bb30577374319bb10e93b55b2a6e7361179aeb95654d520a0587828"
+  },
+  {
+    "kind": "credits",
+    "key": "prep_p13",
+    "path": "art/credits/prep_p13/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/credits_aether/prep_p13/v1/pixel-1x.png",
+    "sha256": "56a88e8b49bcd56f574d779014d4e11646eea2c06fe543202adf941506f3d2de"
+  },
+  {
+    "kind": "character-idle",
+    "key": "hero_body",
+    "path": "art/characters/hero_body/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/hero/results/candidate-1x.png",
+    "sha256": "93f84b848c078fdfe924cbb2cf943d194f27318297bc60a903cc05314dfb930d"
+  },
+  {
+    "kind": "character-action",
+    "key": "hero_body",
+    "path": "art/characters/hero_body/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/hero_body/expanded-v1/action-pixel-1x.png",
+    "sha256": "62f0ccc6b38915d89c0b424e757f127fc0f620618f57cf18d929d40044a781c4"
+  },
+  {
+    "kind": "character-idle",
+    "key": "mage_body",
+    "path": "art/characters/mage_body/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/reserved-color-fix/mage_body/candidate-1x.png",
+    "sha256": "f74b76f81ac4e4cbbf562cfdd96eaca37a2f62ca884a57aef47c612c4a2a1b4a"
+  },
+  {
+    "kind": "character-action",
+    "key": "mage_body",
+    "path": "art/characters/mage_body/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/mage_body/material-sync-v1/action-pixel-1x.png",
+    "sha256": "a705e8eb976290ee9b970e9b7f8428f008b8ed963975b5951cbc6b802067ef1b"
+  },
+  {
+    "kind": "character-idle",
+    "key": "healer_body",
+    "path": "art/characters/healer_body/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/healer/scope-b/pixel-1x.png",
+    "sha256": "31dc21069130f3d8ef30a4b14febd9e627a47dab8d9170e0dfa63733cb1cad0f"
+  },
+  {
+    "kind": "character-action",
+    "key": "healer_body",
+    "path": "art/characters/healer_body/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/healer_body/results/production/action-pixel-1x.png",
+    "sha256": "85086d96ecdd1266d2f6b4e39c7ede1ad3aa560068111dbdd3e4b96c8d4c26ef"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t1_lv1",
+    "path": "art/characters/t1_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/reserved-color-fix/t1_lv1/candidate-1x.png",
+    "sha256": "1928dfc1ca366a581e8ac8ff63d7c5498a44a7cfcd97c0c69dd1ea7224fe692d"
+  },
+  {
+    "kind": "character-action",
+    "key": "t1_lv1",
+    "path": "art/characters/t1_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t1_lv1/results/production/action-pixel-1x.png",
+    "sha256": "09bdff5fc717a075ab01230041b4085cf3f17cdbc3be8476524d4e9412e98aa4"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t2_lv1",
+    "path": "art/characters/t2_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/t2_lv1/candidate-1x.png",
+    "sha256": "69610a616d5d60b2056d37710c0f4cc83cea0ba85dbf62d557577de68d063e0a"
+  },
+  {
+    "kind": "character-action",
+    "key": "t2_lv1",
+    "path": "art/characters/t2_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t2_lv1/material-sync-v1/action-pixel-1x.png",
+    "sha256": "03775ffa33eeca09273273479837480197dd23162dde9ee86c78a21797c4d850"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t3_lv1",
+    "path": "art/characters/t3_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/t3_lv1/candidate-1x.png",
+    "sha256": "95fff621f8d3e6282be0f45365fe049ae993e20f1b2320c9f6b27c0083e74492"
+  },
+  {
+    "kind": "character-action",
+    "key": "t3_lv1",
+    "path": "art/characters/t3_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t3_lv1/results/production/action-pixel-1x.png",
+    "sha256": "54ca3303070c3d840b4b766530edf179667c0ed88a2a4cbbf48d3c57e19e69fe"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t4_lv1",
+    "path": "art/characters/t4_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/t4_lv1/candidate-1x.png",
+    "sha256": "b9f266cf2785700775b80609332f101f0dd014ce67599187c9cb1d7dc1c97395"
+  },
+  {
+    "kind": "character-action",
+    "key": "t4_lv1",
+    "path": "art/characters/t4_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t4_lv1/results/action-pixel-1x.png",
+    "sha256": "2a22b30fcfe085962a2939df1f5518e87d44eb7193d3e73fcb15e67548afc1da"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t5_lv1",
+    "path": "art/characters/t5_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/t5-mouth-reviewed/candidate-1x.png",
+    "sha256": "4c4dd4f5ad2d6e918bbbfe0ef85bdb95961c52621f586731c6d2e697fea2e68a"
+  },
+  {
+    "kind": "character-action",
+    "key": "t5_lv1",
+    "path": "art/characters/t5_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t5_lv1/results/action-pixel-1x.png",
+    "sha256": "ab1a8f0b1ee6a8939e1a2dc98e32cc7cc0c3d2f41bb1cb72cbc505d4dd098850"
+  },
+  {
+    "kind": "character-idle",
+    "key": "t6_lv1",
+    "path": "art/characters/t6_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/t6_lv1/candidate-1x.png",
+    "sha256": "2036995e8ff6f725b19a87b28f3f0740caa5e92fce834f6c6a972e5d657fa6ec"
+  },
+  {
+    "kind": "character-action",
+    "key": "t6_lv1",
+    "path": "art/characters/t6_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t6_lv1/material-sync-v1/action-pixel-1x.png",
+    "sha256": "a8b38a9400f3ea35ecb450f9d04548855823d04e6b73c13bfefada5f05bbe171"
+  },
+  {
+    "kind": "character-idle",
+    "key": "boss_lv1",
+    "path": "art/characters/boss_lv1/idle-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/config_engine/outputs/boss_lv1/candidate-1x.png",
+    "sha256": "14b186e5e3a48376a9cadc4b90dda224ecc98b536cbce3a83ce13119347be63f"
+  },
+  {
+    "kind": "character-action",
+    "key": "boss_lv1",
+    "path": "art/characters/boss_lv1/action-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/boss_lv1/results/action-pixel-1x.png",
+    "sha256": "d68149432b55492d28cac43dafa2c1f0d5c6838e62ce0e3ab90319e3c558365c"
+  },
+  {
+    "kind": "equipment",
+    "key": "equip_helmet_new",
+    "path": "art/equipment/equip_helmet_new/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/equip_icons/equip_helmet_new/pixel-1x.png",
+    "sha256": "32b1b862e3f9e591bd26557cef4e4cc50f8c446db3dec4294e1b57073bb549e8"
+  },
+  {
+    "kind": "equipment",
+    "key": "equip_armor_new",
+    "path": "art/equipment/equip_armor_new/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/equip_icons/equip_armor_new/pixel-1x.png",
+    "sha256": "5740f936a6b2c6e4d5a117b6d18c74f6b9c4a463037ace2320b4ddb36b15244f"
+  },
+  {
+    "kind": "equipment",
+    "key": "equip_shield_new",
+    "path": "art/equipment/equip_shield_new/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/equip_icons/equip_shield_new/pixel-1x.png",
+    "sha256": "2e0a403b955ea3abe6725b1193e20b46877b350633371d99ba186b84e8b22da1"
+  },
+  {
+    "kind": "equipment",
+    "key": "equip_sword_new",
+    "path": "art/equipment/equip_sword_new/pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/equip_icons/equip_sword_new/pixel-1x.png",
+    "sha256": "84863021ff27b830f3e2852958e3198bc9437c74417e324f6daf544030ed661a"
+  },
+  {
+    "kind": "action-prop",
+    "key": "t6_lv1",
+    "path": "art/characters/t6_lv1/prop-pixel-1x.png",
+    "source": "docs/visual-reference/aether/gen_v3/style_everskies/downscale_v3/actions/cases/t6_lv1/separated-v1/assets/flying-green-hoop-1x.png",
+    "sha256": "e3f523d3754f5506a9e0c43143fe277b20a6aea20797ac92cf251d42a55ae1ac"
+  }
+]

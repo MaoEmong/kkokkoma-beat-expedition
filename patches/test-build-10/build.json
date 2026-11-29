@@ -1,0 +1,33 @@
+{
+  "baseSHA256": "13910b942d0e0d9e95fd720de6c729662300ce92a6a2167580e41207f1b00e53",
+  "sha256": "8b697db9890855383c193fe7821e0ca1065f37e9a2fcfa3114e09dcc5348e149",
+  "bytes": 8695534,
+  "publicReplaced": false,
+  "exportReplay": {
+    "baseSHA256": "b3f53378a6472837459d4910bfdd8a81a3371f6d964929a432a2c7029388bc01",
+    "sha256": "8b505f013ab459918d841a4b915bc8f80c2e7b843784a7486f8b146b5ab8a1db",
+    "bytes": 8692558,
+    "encoding": "Unicode copy ranges plus UTF-8 zlib hex insertions",
+    "operations": [
+      {
+        "copy": [
+          0,
+          8607233
+        ]
+      },
+      {
+        "insertZlibHex": "78da7d91cf4a025114c6f7f314a78d330331536d0a648456114181b68b88c96e8d30de8199b18808248618cac2c588696a0aa5162ec40672a1f42e2dbdc777e8aa51d1a2d5c7b9e77ebff34f5055d85e4d6c2c2fadc0473680712960cf2156ef008b21a05f41afc25a3960afd9516fa800b55c02d60925b63acee5b15e50f132c79a1d95dd74b11a8ebd2ee07dfecb7715705f888d50112449d6626702242deab810d7e2c6a96ba4d7f434999fd21c2dae983a255bd3202ac0ef503bccd0a49bb2a8e410c7e12a9fcd38fab19e32f57d936833c8773e6a133763d39f0f91c88e6810dd24b6382fa6f523c2c520b6c58550923e157795c394e9125b3a312c2df6ed53523469660e88337997e5e8396f2db11d5fdf5c4b286ec6dd9ba0f6161635910fcaaa03602d9f353df6d29e0c8fa501be0c011f3dd6a8f0288be54001f4ea58cc03bb7ec7ca802f1b989f630f1d9e9b13ffd0671d4ff918faac5105acdde24567f496fd877fddc7721f58815fad551bd7fc490dec85acfec42f04d86d7f953a9725392a089f3334f228",
+        "decodedSHA256": "945395de9043c4cc69321b9dc1eb1ae319bd0430c3344202a91a9e3aa1b37a58",
+        "decodedBytes": 515
+      },
+      {
+        "copy": [
+          8607233,
+          8607257
+        ]
+      }
+    ],
+    "privacy": "project-relative source metadata only"
+  },
+  "predecessor": "test-build-9b"
+}

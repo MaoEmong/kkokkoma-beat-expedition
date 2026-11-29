@@ -1,0 +1,10 @@
+'use strict';
+// 소리 원본은 동결 전이므로 새 곡·효과음이 없으면 기존 자원을 쓴다.
+(()=>{const R=RhythmGame,P=R.App.prototype,event=P.event,update=P.update,action=P.runMenuAction,key=P.keydown;
+ R.cutsceneTrackFor=function(s){if(s.scene.type!=='cutscene')return null;return ['opening','interlude_d','interlude_g'].includes(s.scene.id)||s.data.scenes.some(x=>x.type==='battle'&&x.next===s.scene.id)?'event_cutscene':null;};
+ R.enemyDemoId=function(s){const e=s.data.enemies[s.cfg().enemyId],id=e.defendSynthByPhase?.[s.battle.phase]||e.defendSynth,bank={...globalThis.synth,...AUDIO.synth};return bank[id]?id:({t5:'demo_rubber',t6:'demo_bubble'}[s.cfg().enemyId]||id);};
+ P.update=function(){const desired=R.cutsceneTrackFor(this.session),original=this.audio.setTrack;this.pendingSceneTrack=desired;const active=desired&&this.audio.scoreFor(desired);if(active)this.audio.setTrack=function(){return original.call(this,desired);};try{return update.call(this);}finally{if(active)this.audio.setTrack=original;}};
+ P.event=function(name,info){if(name==='scene'&&info?.type==='ending'&&this.audio.setEndingSection){const section={bow:'A',fin:'A',roll:'B',credits:'B',shutter:'L'}[info.part];if(section)this.audio.setEndingSection(section,section==='B'?this.audio.now()+this.audio.ahead+.02:undefined);}if(['statusChanged','healerCheer'].includes(name)){if(AUDIO.synth?.[info.sfx]||globalThis.synth?.[info.sfx])this.audio.play(info.sfx);return;}if(name==='endingMusic'){this.pendingEndingMusic=info;this.audio.setEndingSection?.(info.section,info.when);return;}return event.call(this,name,info);};
+ P.keydown=function(e){const s=this.session;if(this.started&&s.scene.part==='roll'&&!this.menuId()&&e.code==='Escape'){if(!this.gate.press(e,this.inputClock(e)))return;e.preventDefault();s.skipCredits(this.now());return;}return key.call(this,e);};
+ P.runMenuAction=function(name){if(name!=='viewPhoto')return action.call(this,name);this.overlay=null;this.menuStack=[];this.resetMenu();this.session.photoReplay=true;this.session.enter('ending_photo',this.now());};
+})();

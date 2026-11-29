@@ -1,0 +1,10 @@
+import{previewTest as test}from'./preview705-harness.mjs';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+const b={console,structuredClone};b.globalThis=b;vm.createContext(b);
+vm.runInContext(readFileSync(process.env.GAME_HTML||new URL('../index.html',import.meta.url),'utf8').match(/<script id="game-code">([\s\S]*?)<\/script>/)[1],b);
+const groups={day:['title','tutorial','act1_card','interlude_a','mg_armor','interlude_a2','battle_t1','interlude_b','mg_bridge'],dusk:['interlude_b2','battle_t2','interlude_c'],night:['opening','camp_act1','interlude_c2','act1_save','act1_complete']};
+const expected=Object.fromEntries(Object.entries(groups).flatMap(([light,ids])=>ids.map(id=>[id,light])));
+test('디자인11-4 확정표와 장면17개의 조명 기준이 일치한다',()=>{const doc=readFileSync(new URL('../../docs/구체화/제1막 데이터.md',import.meta.url),'utf8'),rows=[...doc.matchAll(/^\|\s*\d+\s*\|\s*([a-z0-9_]+)\s*\|\s*(day|dusk|night)\s*\|/gm)];assert.equal(rows.length,17);assert.deepEqual(Object.fromEntries(rows.map(row=>[row[1],row[2]])),expected);assert.deepEqual(Array.from(b.DATA_ACT1.scenes,s=>s.id).sort(),Object.keys(expected).sort());});
+test('실제640 렌더 경로가17장면의 light를 drawStageBg에 전달하고 중단해도 유지한다',()=>{const r=Object.create(b.RhythmGame.Renderer.prototype),original={drawStageBg:b.drawStageBg,setArtContext:b.setArtContext},stop=Symbol('배경 호출 확인'),camp=new Set(['camp_act1','interlude_c2','act1_save','act1_complete']);let actual;r.ctx={clearRect(){}};r.size={w:640,h:360};r.rect=()=>{};r.nodes=new Map();r.app={data:b.DATA_ACT1,now:()=>10,audio:{timing:()=>({beatIndex:16,beatPhase:2/3})},str:id=>b.STRINGS[id],menuId:()=>null};b.setArtContext=()=>{};b.drawStageBg=(set,light)=>{actual={set,light};throw stop;};try{for(const [id,light]of Object.entries(expected)){const s=new b.RhythmGame.Session(b.DATA_ACT1);r.app.session=s;s.enter(id,10);const check=()=>{actual=null;assert.throws(()=>r.draw640(),error=>error===stop);assert.deepEqual(actual,{set:camp.has(id)?'camp':'forest',light},id);};check();if(!['title','mvpComplete'].includes(s.mode)){s.pause(10.1);check();s.resume(20);check();}}}finally{Object.assign(b,original);}});

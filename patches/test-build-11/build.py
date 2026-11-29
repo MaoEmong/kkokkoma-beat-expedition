@@ -1,0 +1,12 @@
+from pathlib import Path
+import hashlib,json,re
+p=Path(__file__).resolve().parent
+base=p.parent/'test-build-10/rhythm-test.html';raw=base.read_bytes();assert hashlib.sha256(raw).hexdigest()=='8b697db9890855383c193fe7821e0ca1065f37e9a2fcfa3114e09dcc5348e149'
+s=raw.decode();count=s.count('this.state.settings.latencyOffsetMs');s=s.replace('this.state.settings.latencyOffsetMs','this.inputOffset731()')
+strings=json.loads((p.parent/'design-730/touch-strings.json').read_text());new=json.loads((p.parent/'design-730/new-strings.json').read_text());variants={k+'__'+device:v[device] for k,v in strings.items() for device in ['mouse','touch']}
+module='\nObject.assign(STRINGS,'+json.dumps({**variants,**new},ensure_ascii=False)+');\n'+(p/'mobile731.js').read_text()+'\n'
+at=s.index('</script>',s.index('<script id="game-code">'));s=s[:at]+module+s[at:]
+css='''<style id="mobile731-css">html.touch,html.touch body{height:100%;overflow:hidden;overscroll-behavior:none;background:#161524}html.touch #shell{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}#safe731{position:fixed;visibility:hidden;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#rotate731{position:fixed;inset:0;z-index:100;background:#161524;color:#f0e0c3;display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;text-align:center;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);font:18px sans-serif}#rotate731 canvas{position:static;flex:none;width:144px;height:144px;image-rendering:pixelated}.phone731{font-size:48px;color:#7ff0d8}#rotate731 p{font-size:15px;margin:0}#rotate731 small{font-size:13px}</style>'''
+s=s.replace('</head>',css+'<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#161524"></head>')
+s=s.replace('<body>','<body><div id="safe731"></div><script>if(matchMedia("(pointer: coarse)").matches){document.documentElement.classList.add("touch");document.querySelector("meta[name=viewport]").content+=",maximum-scale=1,user-scalable=no";}</script>')
+target=p/'rhythm-test.html';target.write_text(s);meta={'baseSHA256':hashlib.sha256(raw).hexdigest(),'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'bytes':target.stat().st_size,'offsetReadSites':count,'publicReplaced':False};(p/'build.json').write_text(json.dumps(meta,indent=2)+'\n');print(meta)

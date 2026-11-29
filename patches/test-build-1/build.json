@@ -1,0 +1,36 @@
+{
+  "baseSHA256": "3dd83915c2dd98992d9dfad0476e8b28bb0b7ed153f7843184c2630d22496a41",
+  "sha256": "0e5d73149100a0f35c851dd55a2735e68a008fd23c0f64f7b70d2c0458cceaeb",
+  "bytes": 7152832,
+  "patches": [
+    "./game/work/test-build-1/fix705.js"
+  ],
+  "publicReplaced": false,
+  "exportReplay": {
+    "baseSHA256": "e2ed33a554e89337dec3b39bd2a64ce79936d4585eddb28db8eeb2a3695c8dd7",
+    "sha256": "02835ee1fc38dbee3ecd7b3bcc30346f462afd3dad72564fde217e15d2e98e7f",
+    "bytes": 7149856,
+    "encoding": "Unicode copy ranges plus UTF-8 zlib hex insertions",
+    "operations": [
+      {
+        "copy": [
+          0,
+          7064909
+        ]
+      },
+      {
+        "insertZlibHex": "78da9591316fc2301085f7fc0a772248c1d00cb4124a19aad215d1b1aa90712e60c9d8d1f992d622fcf73a41408454a16e77cfbe777e9fa3f1982d51d5828011381a6d2aa573262d224852d63856d8cae46ce31982d0ec55985ab850975a48d88321c76cc116e9d378913ef3288e87d9cb41864162cb6cb5f3b4dbbf8b3df015981c10909768c9922f210955e9b225cf517c7f9045bf6c85040cecfd5996a17b6b8559c46e6f664565ba47c62ee19c0bdcbae14115b19b73d7cecdb9ca1fb26ca00c01ea2a87f5663044a00a0deb767329b48e69a75c727598b53d97f4c39da821eef584c2381d50c5a334998403f487fb76c74299a0fbc3c50703688badf5f1788d75497a8da585070c6624b6819675906c4050624b724930eac276aea22c4366702e4cfd197e970e9ae664f939f96acf68bad6f5e3854907be17e2defad9e99b65169aa639c79bc93338d92736bd21f6af653d8af206df71188a28fa051f3effa8",
+        "decodedSHA256": "438bc146abc58f19c502d965f3c90dc91ab01aa4a50339a114f8e1d36dc4f25d",
+        "decodedBytes": 713
+      },
+      {
+        "copy": [
+          7064909,
+          7064933
+        ]
+      }
+    ],
+    "privacy": "project-relative source metadata only"
+  },
+  "predecessor": "bootstrap"
+}

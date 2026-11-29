@@ -1,0 +1,2 @@
+// 승인된 메타데이터 경로만 정규화하며 함수나 그림 데이터는 건드리지 않는다.
+export function normalizePaths741(source){return source.replace(/"(?:[^"\\]|\\.)*"/g,raw=>{let value;try{value=JSON.parse(raw);}catch{return raw;}const home=['','Users',''].join('/');if(!value.includes(home)&&!value.startsWith('docs/'))return raw;value=decodeURIComponent(value).normalize('NFC');const at=value.indexOf('/docs/');return JSON.stringify(at>=0?value.slice(at+1):value);});}

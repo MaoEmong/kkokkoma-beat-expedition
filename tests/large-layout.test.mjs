@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {LARGE_BOXES,LARGE_ANCHORS,LARGE_SCENES,checkLargeLayout} from './large-layout-contract.mjs';
+function fixture(){const part=id=>({box:{...LARGE_BOXES[id]},anchor:{x:LARGE_ANCHORS[id],y:286}}),scene=id=>({box:{...LARGE_SCENES[id]},anchor:{x:330,y:286}});return {logical:{w:640,h:360},hero:{x:266,y:286},enemy:{x:520,y:286},party:Object.fromEntries(['healer','mage','hero'].map(id=>[id,part(id)])),enemyBox:Object.fromEntries(['teacher','boss'].map(id=>[id,part(id)])),lane:{x:8,y:8,w:68,h:288},hpParty:{x:84,y:8,w:152,h:14},hpEnemy:{x:552,y:8,w:80,h:14},dialog:{x:84,y:300,w:548,h:56},enemyName:{x:460,y:132,w:120,h:22},bossName:{x:432,y:104,w:120,h:18},scenes:{camp:{hero:scene('camp'),protectMoon:{...LARGE_SCENES.moon}},mg_armor:{hero2x:{...scene('armor'),scale:1}},mg_bridge:{heroStart:scene('bridgeStart'),heroEnd:scene('bridgeEnd')}}};}
+test('실측 큰 칸 배치는 발y286과 파티·선생님·원장님 전용 이름칸 간격을 지킨다',()=>{assert.deepEqual(checkLargeLayout(fixture()),{errors:[],risks:[]});});
+test('작은 칸의 크기·옛 위치·어긋난 발·화면 밖 배치를 거부한다',()=>{for(const edit of [l=>l.party.hero.box.w=60,l=>l.party.hero.box.x=216,l=>l.party.hero.anchor.y=285,l=>l.enemyBox.teacher.box.y=182,l=>l.enemyBox.teacher.box.x=620]){const layout=fixture();edit(layout);assert.ok(checkLargeLayout(layout).errors.length);}});
+test('새 크기로 키운 뒤에도 레인·대사창을 침범하면 탐지한다',()=>{for(const edit of [l=>l.lane.w=240,l=>l.dialog.y=280]){const layout=fixture();edit(layout);assert.ok(checkLargeLayout(layout).errors.some(e=>e.includes(':overlap:')));}});
+test('갑옷1배·쉼터·다리·달·이름칸·앵커의 옛 기준이 되살아나면 탐지한다',()=>{for(const edit of [l=>l.scenes.mg_armor.hero2x.scale=2,l=>l.scenes.camp.hero.box.x=216,l=>l.scenes.mg_bridge.heroEnd.box.w=60,l=>l.scenes.camp.protectMoon.x=440,l=>l.bossName.y=136,l=>l.party.hero.anchor.x=277]){const layout=fixture();edit(layout);assert.ok(checkLargeLayout(layout).errors.length);}});
+test('아트 작업본의 실제 ART_LAYOUT이 실측 변경표와 일치한다',()=>{const box={PALETTE:Array(62).fill('#000000'),SPRITES:{}};vm.createContext(box);vm.runInContext(readFileSync(new URL('../src/art/draw.js',import.meta.url),'utf8'),box);assert.deepEqual(checkLargeLayout(box.ART_LAYOUT),{errors:[],risks:[]});});
